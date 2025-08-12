@@ -1,170 +1,165 @@
+<DOCUMENT filename="index.html">
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
     <link rel="stylesheet" href="index.css">
-    <title>Portifolio</title>
 </head>
 <body>
-    <nav id="navigation">
-        <img src="https://img.icons8.com/?size=96&id=40eNRLo1QGBA&format=png" alt="" class="logo">
-        <ul id="navigation-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#contact">Contact Me</a></li>
-        </ul>
-        <img src="https://uxwing.com/wp-content/themes/uxwing/download/editing-user-action/three-horizontal-lines-icon.svg" alt="" class="menu">
+    <nav>
+        <div class="nav-container">
+            <span class="nav-logo">Portfolio</span>
+            <ul id="navigation-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact Me</a></li>
+            </ul>
+            <img class="menu" src="https://uxwing.com/wp-content/themes/uxwing/download/editing-user-action/three-horizontal-lines-icon.svg" alt="menu icon">
+        </div>
     </nav>
-        
+
     <main>
-        <section class="home-section" id="home">
+        <section id="home" class="home-section">
             <div class="home-container">
-                <div>
-                    <h1 class="header">Hi, I am Adeodatus, <br><span>a front-end web developer.</span></h1>
-                    <p>
-                        A results-driven web developer eager to contribute
-                        innovative solutions in the tech world. With a strong
-                        foundation in front-end development. My expertise in
-                        React, Tailwind CSS, and API integration enables me
-                        to create seamless, responsive user experiences. I
-                        thrive in problem-solving, collaborating in dynamic
-                        teams, and developing solutions that drive user
-                        engagement and business growth.
-                    </p>
+                <div class="intro-text">
+                    <h1>Hi, I am Adeodatus,<br>a front-end web developer.</h1>
+                    <p>A results-driven web developer eager to contribute innovative solutions in the tech world. With a strong foundation in front-end development. My expertise in React, Tailwind CSS, and modern web technologies enables me to create user-centric applications that thrive in problem-solving, collaborating in dynamic teams, and developing solutions that drive user engagement and business growth.</p>
                     <div class="btn-container">
-                        <a href="https://www.linkedin.com/in/adeodatus-nkundimana-a9178228b/" target="_blank"><button class="resume-btn">View My Linkedin</button></a>
-                        <a href="https://github.com/NK-Adeodatus" target="_blank"><button class="github-btn">View My Github</button></a>                       
+                        <button class="portfolio-btn">View My Portfolio</button>
+                        <button class="contact-btn">Contact Me</button>
                     </div>
                 </div>
-                <img src="images/3411109.jpg" alt="" id="home-img">
+                <img id="hero-image" src="./images/profile_pic2.jpg" alt="Code on screen"> 
             </div>
         </section>
-        <section class="projects-section" id="projects">
+
+        <section id="projects" class="projects-section">
             <h2>Projects</h2>
+            <p>A collection of projects showcasing my skills in web development and problem-solving abilities.</p>
             <div class="project-cards">
-                <div class="moviehub-card">
-                    <img src="images/Home.png" alt="Movie Hub">                                        
-                    <h4>MovieHub</h4>
-                    <p>
-                        movie discovery website that allows users to search for movies, explore various categories like Movies,
-                        TV Series, and Popular, and seamlessly navigate through curated content.
-                    </p>
-                    <div class="tech">
-                        <p class="javascript">JavaScript</p> 
-                        <p class="react">React</p>
-                        <a href="https://github.com/NK-Adeodatus/Perojects001/tree/main/Movie-Website" target="_blank"><button class="code-btn">View Source Code</button></a>
+                <div class="project-card">
+                    <img src="./images/Movie.png" alt="MovieHub">
+                    <h3>MovieHub</h3>
+                    <p>A movie discovery website that allows users to search for movies, explore various categories like Movies, TV Series, and Popular, and seamlessly navigate through curated content.</p>
+                    <div class="project-buttons">
+                        <button class="demo-btn">View Demo</button>
+                        <button class="code-btn">View Source Code</button>
                     </div>
                 </div>
-                <div class="quizapp-card">
-                    <img src="images/Game over.png" alt="Quiz app">
-                    <h4>Quiz App</h4>
-                    <p>
-                        A fun, timed question-and-answer game where players are challenged with random trivia questions.
-                    </p>
-                    <div class="tech">  
-                        <p class="javascript">JavaScript</p>
-                        <a href="https://github.com/NK-Adeodatus/Perojects001/tree/main/Q%26A_Game" target="_blank"><button class="code-btn">View Source Code</button></a>
+                <div class="project-card">
+                    <img src="./images/Playing.png" alt="Quiz App">
+                    <h3>Quiz App</h3>
+                    <p>A fun, timed question-and-answer game where players are challenged with random trivia questions.</p>
+                    <div class="project-buttons">
+                        <button class="demo-btn">View Demo</button>
+                        <button class="code-btn">View Source Code</button>
                     </div>
                 </div>
             </div>
-            
         </section>
-        <section class="skills-section" id="skills">
+
+        <section id="skills" class="skills-section">
             <h2>Skills</h2>
+            <p>A comprehensive overview of my technical expertise and professional capabilities.</p>
             <div class="skills-container">
-                <div class="tech-skills-list">
-                    <p class="title">Tecnical Skills</p>
+                <div class="technical-skills">
+                    <h3>Technical Skills</h3>
                     <ul>
-                        <li>Proficiency in HTML.</li>
-                        <li>Proficiency in CSS.</li>
-                        <li>Profeciency in Javascript.</li>
-                        <li>Responsive design.</li>
-                        <li>UI/UX design.</li>
-                        <li>Experienced with React framework.</li>
-                        <li>Familiar with Bootstrap and Tailwind framwork.</li>
-                </ul>
+                        <li>Proficiency in HTML</li>
+                        <li>Proficiency in CSS</li>
+                        <li>Proficiency in JavaScript</li>
+                        <li>Responsive design</li>
+                        <li>UI/UX design</li>
+                        <li>Experienced with React framework</li>
+                        <li>Familiar with Bootstrap and Tailwind framework</li>
+                    </ul>
                 </div>
-                <div class="soft-skills-list">
-                    <p class="title">Soft Skills</p>
+                <div class="soft-skills">
+                    <h3>Soft Skills</h3>
                     <ul>
-                        <li>Problem Solving.</li>
-                        <li>Teamwork and collaboration.</li>
+                        <li>Problem Solving</li>
+                        <li>Teamwork and collaboration</li>
                         <li>Communication</li>
                         <li>Creativity</li>
-                        <li>Self motivated.</li>
+                        <li>Self-motivated</li>
                         <li>Adaptability</li>
-                        <li>Resilience & Perseverance.</li>
+                        <li>Resilience & Perseverance</li>
                         <li>Time management</li>
                     </ul>
                 </div>
-                
             </div>
-            
         </section>
-        <section class="Education-section" id="Education">
+
+        <section id="education" class="education-section">
             <h2>Education</h2>
-            <p class="university-name">African Leadership University</p>
-            <p class="degree">Bachelors of Software Engineering</p>
-            <p class="time-of-study">Current student, Expected graduation: April 2027</p>
-            <p class="certifications">Certifications</p>
-            <div class="certification-container">
-                <p class="cer-header">Cousera <span>-- Earned Certificate from Coursera in Advanced React Skills</span></p>
-                <p class="date">October 2024 - January 2025</p>
-                <p>Covered Class Components in React, React Router 6,
-                    React hooks, Styled Component in React, Redux in JavaScript and React and built a Movie Search App.</p>
+            <p>My academic background and professional certifications that support my development expertise.</p>
+            <div class="education-card">
+                <h3>African Leadership University</h3>
+                <p>Bachelor of Software Engineering</p>
+                <p>Current student. Expected graduation April 2027</p>
             </div>
-            <div class="certification-container">
-                <p class="cer-header">Cousera <span>-- Earned Certificate from Coursera in Fundamentals of UI/UX Design</span></p>
-                <p class="date">November 2024 - December 2024</p>
-                <p>Covered Design thinking, User experience desing, User interface design, and Human centered design.</p>
+            <h3>Certifications</h3>
+            <div class="certification-card">
+                <h4>Certificate from Coursera in Advanced React Skills</h4>
+                <p>10 May 2024 - January 2025</p>
+                <p>Earned Certificate from Coursera in Advanced React Skills. Covered Class Components in React, React Router & React Hooks, Styled Component in React, Redux in JavaScript and React and built a Movie Search App.</p>
+            </div>
+            <div class="certification-card">
+                <h4>Certificate from Coursera in Fundamentals of UI/UX Design</h4>
+                <p>June 2023 - September 2023</p>
+                <p>Covered Class Components in React, React Router & React Hooks, Styled Component in React, Redux in JavaScript and React and built a Movie Search App.</p>
+            </div>
+            <div class="certification-card">
+                <h4>User experience design, User Interface design, and Human-centered design</h4>
+                <p>Ongoing</p>
+                <p>Covered Design thinking, User experience design, User interface design, User interface design, and Human centered design.</p>
             </div>
         </section>
-        <section class="contact-me-section" id="contact">
+
+        <section id="contact" class="contact-section">
             <h2>Contact Me</h2>
+            <p>Ready to start a project together? Let's connect and bring your ideas to life!</p>
             <div class="contact-container">
-                <div class="form-container">
-                <form action="">
-                    <label for="name">Full Name:</label>
-                    <input type="text" id="name" placeholder="Your full name">
+                <form>
+                    <label for="full-name">Full Name:</label>
+                    <input type="text" id="full-name" placeholder="Your full name">
+                    
                     <label for="email">Email:</label>
-                    <input type="text" id="email" placeholder="Your email" required>
-                    <p id="email-error" style="color: red; display: none;">Please enter a valid email address</p>
-                    <label for="textbox">Message:</label>
-                    <textarea name="" id="textbox" placeholder="Type your message here..." required></textarea>
-                    <input type="submit" id="submit-btn">
+                    <input type="email" id="email" placeholder="Your email">
+                    <span id="email-error" style="display: none; color: red;">Please enter a valid email address</span>
+                    
+                    <label for="message">Message:</label>
+                    <textarea id="message" placeholder="Type your message here..."></textarea>
+                    
+                    <button type="submit" id="submit-btn">Send Message</button>
                 </form>
             </div>
-            </div>
-            
         </section>
     </main>
+
     <footer>
         <div class="logos-container">
-
-            <a href="https://www.linkedin.com/in/adeodatus-nkundimana-a9178228b/" target="_blank">
-                <div>
-                    <img src="https://www.svgrepo.com/show/494312/linkedin-rounded.svg" alt="">
-                    <p>LinkedIn</p>
-                </div>
-            </a>
-            <a href="https://github.com/NK-Adeodatus" target="_blank">
-                <div>
-                <img src="https://www.svgrepo.com/show/512317/github-142.svg" alt="">
-                <p>Github</p>
-                </div>
-            </a>
-            <a href="https://x.com/adeodatus32909" target="_blank">
-                <div>
-                <img src="https://cdn2.iconfinder.com/data/icons/threads-by-instagram/24/x-logo-twitter-new-brand-contained-256.png" alt="">
-                <p>X - twitter</p>
+            <div>
+                <img src="https://via.placeholder.com/25?text=LI" alt="LinkedIn">
+                <a href="#">LinkedIn</a>
             </div>
-            </a>
-            
+            <div>
+                <img src="https://via.placeholder.com/25?text=GH" alt="Github">
+                <a href="#">Github</a>
+            </div>
+            <div>
+                <img src="https://via.placeholder.com/25?text=X" alt="X">
+                <a href="#">X - twitter</a>
+            </div>
         </div>
+        <p>Made with ❤️ by Adeodatus. © All rights reserved.</p>
     </footer>
+
     <script src="index.js"></script>
 </body>
 </html>
+</DOCUMENT>
