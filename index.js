@@ -105,5 +105,12 @@ form.addEventListener('submit', (e) => {
     if (!emailRegex.test(email.value)) {
         e.preventDefault();
         emailError.style.display = 'block';
+    } else {
+        // If email is valid, prevent default form submission
+        e.preventDefault();
+        // Clear the form inputs
+        form.reset();
+        // Show success message
+        alert('Message sent successfully!');
     }
 });
