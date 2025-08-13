@@ -300,6 +300,14 @@ form input, form textarea {
     margin-bottom: 1rem;
 }
 
+form textarea {
+    resize: none;
+    height: 120px;
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #1f2937;
+}
+
 form button {
     background-color: #1f2937;
     color: white;
