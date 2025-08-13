@@ -23,10 +23,53 @@ menu.addEventListener('click', () => {
 // Listen to click on the link in the navigation to remove the active class on nav if clicked
 links.forEach((link) => {
     link.addEventListener('click', () => {
+        // Remove active class from all links
+        links.forEach((l) => {
+            l.classList.remove("active");
+        });
+        
+        // Add active class to clicked link
+        link.classList.add("active");
+        
         if (window.innerWidth < 768) {
             navLinks.classList.remove("active");
             srcSwitch();
         }
+    });
+});
+
+// Add active class to the link corresponding to the current section when page loads
+document.addEventListener('DOMContentLoaded', () => {
+    const sections = document.querySelectorAll('section');
+    const navLinks = document.querySelectorAll('#navigation-links li a');
+    
+    // Set initial active link based on hash or default to home
+    const currentHash = window.location.hash || '#home';
+    navLinks.forEach(link => {
+        if (link.getAttribute('href') === currentHash) {
+            link.classList.add('active');
+        }
+    });
+    
+    // Update active link on scroll
+    window.addEventListener('scroll', () => {
+        let current = '';
+        
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop;
+            const sectionHeight = section.clientHeight;
+            
+            if (pageYOffset >= (sectionTop - 200)) {
+                current = section.getAttribute('id');
+            }
+        });
+        
+        navLinks.forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('href') === `#${current}`) {
+                link.classList.add('active');
+            }
+        });
     });
 });
 
