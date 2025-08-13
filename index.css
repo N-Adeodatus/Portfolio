@@ -268,11 +268,14 @@ li {
 
 .contact-links {
     max-width: 50%;
+    margin-right: 2rem;
 }
 
 .contact-container {
+    
     max-width: 600px;
-    margin: 0 auto;
+    width: 100%;
+    margin: 0 ;
 }
 
 form {
@@ -281,6 +284,7 @@ form {
     border-radius: 0.5rem;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
     border: 1px solid #d1d5db;
+    width: 100%;
 }
 form label {
     font-weight: 500;
@@ -386,5 +390,19 @@ footer {
 
     .btn-container button {
         margin: 0.5rem;
+    }
+
+    /* Change contact section layout on small screens */
+    .contact {
+        flex-direction: column;
+    }
+
+    .contact-links {
+        max-width: 100%;
+        margin-bottom: 2rem;
+    }
+
+    .contact-container {
+        max-width: 100%;
     }
 }

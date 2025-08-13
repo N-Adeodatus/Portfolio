@@ -22,15 +22,30 @@ menu.addEventListener('click', () => {
 
 // Listen to click on the link in the navigation to remove the active class on nav if clicked
 links.forEach((link) => {
-    link.addEventListener('click', () => {
+    link.addEventListener('click', (e) => {
+        // Prevent default anchor behavior
+        e.preventDefault();
+
         // Remove active class from all links
         links.forEach((l) => {
             l.classList.remove("active");
         });
-        
+
         // Add active class to clicked link
         link.classList.add("active");
-        
+
+        // Get the target section
+        const targetId = link.getAttribute('href');
+        const targetSection = document.querySelector(targetId);
+
+        // Smooth scroll to the target section
+        if (targetSection) {
+            targetSection.scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+        }
+
         if (window.innerWidth < 768) {
             navLinks.classList.remove("active");
             srcSwitch();
